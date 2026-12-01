@@ -49,10 +49,10 @@ nav a:hover { color: var(--ink); }
 .button:hover { border-color: var(--accent); }
 .button.primary { background: var(--accent); color: white; border-color: var(--accent); }
 .profile-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; background: linear-gradient(160deg, #fff, var(--soft)); box-shadow: 0 20px 60px rgba(24,33,43,.08); }
-.profile-card > div:not(.monogram) { padding: 17px 0; border-top: 1px solid var(--line); }
+.profile-card > div { padding: 17px 0; border-top: 1px solid var(--line); }
 .profile-card strong, .profile-card span { display: block; }
 .profile-card span { color: var(--muted); margin-top: 2px; font-size: 15px; }
-.monogram { width: 84px; height: 84px; display: grid; place-items: center; margin-bottom: 24px; border-radius: 50%; background: var(--accent); color: white; font-family: Georgia, serif; font-size: 30px; }
+.profile-portrait { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto 24px; border-radius: 12px; }
 
 .section { padding-block: 96px; scroll-margin-top: 68px; }
 .alt { background: var(--soft); }
